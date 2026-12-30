@@ -1,4 +1,4 @@
-# Hi! I'm Pedro 👋
+# Hi! 👋
 Currently living in the [5th largest city in the world](https://en.wikipedia.org/wiki/Mexico_City). 
 
 You may find some of the projects hosted here interesting!

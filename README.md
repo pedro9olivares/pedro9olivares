@@ -1,4 +1,3 @@
-![cafecito](https://github.com/pedro9olivares/pedro9olivares/blob/main/imgs/coffee-coffee.jpg?raw=true)
 # Hi! I'm Pedro 👋
 Currently living in the [5th largest city in the world](https://en.wikipedia.org/wiki/Mexico_City). 
 
